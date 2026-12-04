@@ -23,7 +23,7 @@ BASE = "/demo-embajadoras/"
 SITIO = Path(__file__).resolve().parent.parent / "sitio" / BASE.strip("/")
 
 CALENDAR = "https://calendar.app.google/a8F5saYxdxWwMsWz7"
-WHATSAPP = "https://wa.me/56985272032?text=" + quote(
+WHATSAPP = "https://wa.me/56935650434?text=" + quote(
     "Hola, vi la demo de la App Embajadoras en ardillalab.com y me gustaría agendar una reunión")
 
 

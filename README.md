@@ -80,7 +80,7 @@ Netlify publica la carpeta `sitio/` sin paso de build (ver `netlify.toml`).
 
 Agenda una conversación en
 [Google Calendar](https://calendar.app.google/a8F5saYxdxWwMsWz7) o escribe por
-[WhatsApp](https://wa.me/56985272032). Más en [ardillalab.com](https://ardillalab.com).
+[WhatsApp](https://wa.me/56935650434). Más en [ardillalab.com](https://ardillalab.com).
 
 ---
 
